@@ -1,0 +1,185 @@
+:root{
+  --bg: #fbfbfd;
+  --card: #ffffff;
+  --muted: #7b7b8a;
+  --accent: #f7d6e0;
+  --radius: 14px;
+  --max-width: 1100px;
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#fbfbfd 0%, #f3f6ff 100%);
+  color:#111;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:32px 16px;
+  display:flex;
+  justify-content:center;
+}
+
+.container{
+  width:100%;
+  max-width:var(--max-width);
+  background:var(--card);
+  border-radius:18px;
+  padding:20px;
+  box-shadow: 0 8px 28px rgba(30,40,80,0.08);
+}
+
+/* Header */
+header{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  margin-bottom:12px;
+}
+h1{
+  margin:0;
+  font-size:20px;
+  letter-spacing:0.2px;
+}
+.subtitle{
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* Controls */
+.controls{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  align-items:center;
+  margin:14px 0;
+  flex-wrap:wrap;
+}
+.new-habit{
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+.new-habit input{
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #e6e6ef;
+  min-width:220px;
+  outline:none;
+}
+button{
+  padding:10px 12px;
+  border-radius:10px;
+  border:0;
+  cursor:pointer;
+  background:#5561f2;
+  color:#fff;
+  font-weight:600;
+  box-shadow: 0 6px 14px rgba(85,97,242,0.14);
+}
+#resetAllBtn, #restoreDefaultsBtn{
+  background:transparent;
+  color:var(--muted);
+  border:1px solid #eef0ff;
+  box-shadow:none;
+}
+
+/* Habit card */
+.habit{
+  background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(250,250,255,0.9));
+  border-radius:12px;
+  padding:14px;
+  margin-bottom:14px;
+  box-shadow: 0 4px 10px rgba(48,63,120,0.04);
+}
+.habit-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.habit-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.color-swatch{
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  border:2px solid rgba(0,0,0,0.06);
+  cursor:pointer;
+  flex-shrink:0;
+}
+.habit-meta{
+  display:flex;
+  flex-direction:column;
+}
+.habit-name{
+  font-weight:700;
+  font-size:15px;
+}
+.habit-controls{
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+.icon-btn{
+  background:transparent;
+  border:0;
+  padding:8px;
+  border-radius:8px;
+  cursor:pointer;
+  color:var(--muted);
+}
+.icon-btn:hover{background:rgba(0,0,0,0.03)}
+
+/* Days grid */
+.days{
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap;
+  margin-top:12px;
+}
+.day{
+  width:28px;
+  height:28px;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:11px;
+  color:#666;
+  border:1px solid rgba(20,20,30,0.06);
+  cursor:pointer;
+  user-select:none;
+  transition: all 150ms ease;
+  background:transparent;
+}
+.day.done{
+  color:#fff;
+  border:0;
+  transform:scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.10);
+}
+
+/* Small controls row */
+.small-row{
+  display:flex;
+  gap:8px;
+  margin-top:10px;
+  align-items:center;
+}
+.small-row button{padding:8px 10px;font-size:13px;border-radius:8px}
+
+/* Footer */
+footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+/* Responsive tweaks */
+@media (max-width:720px){
+  .day{width:24px;height:24px;font-size:10px}
+  .color-swatch{width:30px;height:30px}
+  .new-habit input{min-width:140px}
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>90-Day Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>90-Day Challenge — Habit Tracker</h1>
+      <p class="subtitle">Click a day to mark it done. Pick a color for each habit. Your progress is saved.</p>
+    </header>
+
+    <section class="controls">
+      <div class="new-habit">
+        <input id="newHabitInput" type="text" placeholder="Add a new habit (e.g. meditate)" />
+        <button id="addHabitBtn">Add Habit</button>
+      </div>
+      <div class="global-actions">
+        <button id="resetAllBtn" title="Clear all progress">Reset All Progress</button>
+        <button id="restoreDefaultsBtn" title="Restore default habits">Restore Default Habits</button>
+      </div>
+    </section>
+
+    <main id="habitsContainer">
+      <!-- Habits will be injected here -->
+    </main>
+
+    <footer>
+      <p>Made with salsabil  — 90 days to form habits.</p>
+    </footer>
+  </div>
+
+  <!-- hidden color input used per-habit -->
+  <input id="colorPicker" type="color" style="position:absolute;left:-9999px" />
+
+  <script src="script.js"></script>
+</body>
+</html>
